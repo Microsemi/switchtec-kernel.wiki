@@ -10,7 +10,7 @@ The code in master branch is up to date and passed basic test. Master branch alw
 
 ### Backport branches
 To work with many other kernel versions, we also maintained a handful of backport branches. These branches have the same features as master branch. For a feature change, it's first merged into master, and then be merged from master into backport branches. Except kernel APIs, the code of backport branches are same as master's. These branches exist with infinite lifetime. 
-* backport_4.12
+* backport_4.12_to_4.15
 * backport_4.8_to_4.11
 * backport_4.4_to_4.7
 * backport_3.10_to_4.3

@@ -1,4 +1,4 @@
-Switchtec-kernel repository hosts many branches. Based on the purpose of the branches, they can be divided into three groups.
+Switchtec-kernel repository hosts many branches. Based on the use of the branches, they can be divided into three groups.
 * master branch
 * backport branches
 * topic branches

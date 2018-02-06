@@ -5,15 +5,16 @@ Switchtec-kernel repository hosts many branches. Based on the use of the branche
 * release branches
 
 ### Master branch
-The code in master branch is up to date and passed basic test. Master branch always tries to be compatible with 'latest' kernel. Currently, master branch code is compatible with kernel v4.13 to v4.14. 
+The code in master branch is up to date and passed basic test. Master branch always tries to be compatible with 'latest' kernel. Currently, master branch code is compatible with kernel v4.15. 
 * master
 
 ### Backport branches
 To work with many other kernel versions, we also maintained a handful of backport branches. These branches have the same features as master branch. For a feature change, it's first merged into master, and then be merged from master into backport branches. Except kernel APIs, the code of backport branches are same as master's. These branches exist with infinite lifetime. 
-* backport_4.12_to_4.15
-* backport_4.8_to_4.11
-* backport_4.4_to_4.7
 * backport_3.10_to_4.3
+* backport_4.4_to_4.7
+* backport_4.8_to_4.11
+* backport_4.12
+* backport_4.13_to_4.14
 
 ### Topic branches (aka feature branches)
 When a specific change is to be added, it first goes into a topic branch. There may be multiple topic branches. A topic branch exists as long as the topic is in development. A topic branch will eventually be merged back into master or discarded. 

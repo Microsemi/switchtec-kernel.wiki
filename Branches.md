@@ -15,7 +15,7 @@ The code in master branch is up to date and passed test. Master branch always tr
 ### Backport branches
 To work with many other kernel versions, we also created some backport branches. Different kernels may vary in the APIs or the supported features, that's why we have these driver backports. For a feature change, it's first merged into master, and then be merged from master into the backport branches if applicable. These branches exist with infinite lifetime. 
 
-**NOTE: The backport branches may not be up-to-date. Merge master branch in your clone if you find it's not aligned with master branch.**
+**NOTE: The backport branches may not be up-to-date. Merge the master branch into a backport branch in your clone if you find it's not aligned with the master branch.**
 
 * backport_centos7_3.10_with_NTB
 * backport_ubuntu_16.04.2_4.4.0-62-generic

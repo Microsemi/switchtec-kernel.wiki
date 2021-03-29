@@ -6,7 +6,7 @@ Switchtec-kernel repository hosts many branches. Based on the use of the branche
 * release branches
 
 ### Master branch
-The code in master branch is up to date and passed test. Master branch always tries to be compatible with 'latest' kernel. Currently, master branch code is compatible with kernel v5.6. 
+The code in master branch is up to date and passed test. Master branch always tries to be compatible with 'latest' kernel. Currently, master branch code is compatible with kernel v5.7, v5.8, v5.9, v5.10 and v5.11. 
 * master
 
 ### Devel branch
